@@ -1,0 +1,15 @@
+# WatchDog Server
+### ROS2 Services
+- WatchDragon.cpp
+
+`Checks in with RobotController and CoProcessor to protect runaway code events and loss of control events due to disconnects.`
+
+# WatchDog Client
+### ROS2 Services
+- WatchDragon-sacrifice.cpp
+
+`This serves the purpose of feeding the watchdog in relation to the robot control system and safety mechanisms`
+
+# Drive Station Core
+
+# Wireless Management Server

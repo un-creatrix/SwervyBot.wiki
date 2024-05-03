@@ -13,3 +13,11 @@
 # Drive Station Core
 
 # Wireless Management Server
+
+# Platform CAN Control and MPU Processing
+### ROS2 Services
+- 
+- 
+### Supporting Documentation
+* [REV Robotics SparkMAX - Documentation](https://docs.revrobotics.com/sparkmax/operating-modes/control-interfaces)
+* [REV Robotics SparkMAX - Github](https://github.com/REVrobotics/CANBridge/)
